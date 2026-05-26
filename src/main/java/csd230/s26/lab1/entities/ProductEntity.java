@@ -39,6 +39,9 @@ public abstract class ProductEntity implements Serializable, SaleableItem {
     public String getProductId() { return productId; }
     public void setProductId(String productId) { this.productId = productId; }
 
+    public String getProductType() {
+        return this.getClass().getSimpleName();
+    }
     @Override
     public boolean equals(Object o) {
         if (o == null || getClass() != o.getClass()) return false;
